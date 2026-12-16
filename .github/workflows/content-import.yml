@@ -2,7 +2,7 @@ name: Content import
 
 on:
   push:
-    branches: [main, "codex/**"]
+    branches: [main, "codex/**", "ava-makar-app"]
     paths: ["tools/import/**", "data/content/**", ".github/workflows/content-import.yml"]
   workflow_dispatch:
 

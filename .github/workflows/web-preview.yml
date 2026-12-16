@@ -2,7 +2,7 @@ name: Web preview
 
 on:
   push:
-    branches: [main, "codex/**"]
+    branches: [main, "codex/**", "ava-makar-app"]
   workflow_dispatch:
 
 permissions:
@@ -47,7 +47,7 @@ jobs:
       - run: flutter pub get
       - run: flutter analyze
       - run: flutter test
-      - run: flutter build web --release --no-web-resources-cdn --base-href /ava-makar-app/
+      - run: flutter build web --release --no-web-resources-cdn --base-href /Library-/
 
       - name: Publish to gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
