@@ -55,7 +55,7 @@ function ensureState() {
   fs.mkdirSync(STATE, { recursive: true });
   const gi = path.join(STATE, '.gitignore');
   // working logs stay local; PROJECT_STATE.md and last-read.json are meant to be committed
-  if (!fs.existsSync(gi)) fs.writeFileSync(gi, 'read-log.json\nrequired.json\ndirty.json\nrepo-map.md\n');
+  if (!fs.existsSync(gi)) fs.writeFileSync(gi, 'read-log.json\nrequired.json\ndirty.json\nrepo-map.md\nstop-blocks.json\n');
 }
 function readJson(file, fallback) {
   try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; }

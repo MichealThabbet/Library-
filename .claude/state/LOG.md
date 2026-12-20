@@ -7,3 +7,8 @@
 - tested: node .claude/scripts/kit-selftest-flow.js -> flow: 16 of 16 checks pass
 - branch: kit-v5, not pushed (waiting for the owner)
 - next step: open a session on this repository alone so the hooks run and the takeover starts
+### 17:33 - Kit V5 update: lib.js and .claude/state/.gitignore
+- done: .claude/hooks/lib.js replaced by the owner's updated kit file (adds stop-blocks.json to the default .gitignore list); .claude/state/.gitignore written with the full list (read-log.json, required.json, dirty.json, repo-map.md, stop-blocks.json)
+- decision: the full list, not the single line, because the kit only writes its defaults when .gitignore does not exist yet
+- tested: lib.js sha256 80ef41099cdb9313... matches the kit list; kit-selftest-guard -> guard.js: 65 of 65 cases pass
+- next step: push kit-v5 (owner approved)
